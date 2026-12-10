@@ -1,0 +1,9 @@
+{
+  "svgPath": "mirror-line.svg",
+  "svgFilename": "mirror-line.svg",
+  "brandColor": "#f2ede4",
+  "tone": "neutral",
+  "motion": "float-spin",
+  "rotateSpeed": 0.3,
+  "source": "https://mirrorline.se/app/themes/mirrorline/svg/mirrorline-logo.svg"
+}
